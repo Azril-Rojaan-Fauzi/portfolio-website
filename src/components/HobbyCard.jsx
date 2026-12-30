@@ -36,8 +36,13 @@ const HobbyCard = () => {
           containerRef={grid2Container}
         />
         <Card
-          style={{ rotate: "30deg", top: "10%", left: "40%" }}
+          style={{ rotate: "30deg", top: "10%", left: "20%" }}
           image="assets/logos/valorant-logo.png"
+          containerRef={grid2Container}
+        />
+        <Card
+          style={{ rotate: "0deg", top: "10%", left: "40%" }}
+          text="RUNNING"
           containerRef={grid2Container}
         />
         <Card
