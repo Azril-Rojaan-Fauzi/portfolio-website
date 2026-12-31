@@ -14,6 +14,7 @@ const Certificates = () => {
           <Certificate key={certificate.id} {...certificate} />
         ))}
       </div>
+      <div className="mt-12 h-[1px] w-full bg-gradient-to-r from-transparent via-neutral-700 to-transparent" />
     </section>
   );
 };
