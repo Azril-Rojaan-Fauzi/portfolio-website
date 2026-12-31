@@ -29,4 +29,33 @@ export const myProjects = [
       },
     ],
   },
+  {
+    id: 2,
+    title: "LPKSM Yasa Nata Budi",
+    description:
+      "LPKSM Yasa Nata Budi is a licensed non-governmental consumer protection organization that focuses on environmental safety and public health advocacy throughout Indonesia.",
+    subDescription: [
+      "Creating a website for LPKSM Yasa Nata Budi, an organization that focuses on environmental safety and public health advocacy throughout Indonesia.",
+    ],
+    href: "https://yasanatabudi.org/",
+    logo: "",
+    image: "/assets/projects/lpksm-yasa.png",
+    tags: [
+      {
+        id: 1,
+        name: "NextJS",
+        path: "/assets/logos/nextjs.png",
+      },
+      {
+        id: 2,
+        name: "Tailwind",
+        path: "/assets/logos/Tailwind-logo.png",
+      },
+      {
+        id: 3,
+        name: "Supabase",
+        path: "/assets/logos/Supabase.svg",
+      },
+    ],
+  },
 ];
