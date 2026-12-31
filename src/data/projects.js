@@ -44,7 +44,7 @@ export const myProjects = [
       {
         id: 1,
         name: "NextJS",
-        path: "/assets/logos/nextjs.png",
+        path: "/assets/logos/NextJS-logo.png",
       },
       {
         id: 2,

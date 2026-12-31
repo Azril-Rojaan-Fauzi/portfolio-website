@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "motion/react";
 
 const SkillCard = () => {
   const [skillText, setSkillText] = useState("Skills");
-  const icons = ["Html", "Css", "Javascript", "React", "Firebase", "Tailwind"];
+  const icons = ["Html", "Css", "Javascript", "React", "NextJS", "Firebase", "Tailwind"];
   return (
     <div className="grid-default-color grid-5" id="skills">
       <div className="flex h-full w-full flex-col gap-8">
