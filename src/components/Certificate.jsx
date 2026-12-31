@@ -1,8 +1,10 @@
 import { ArrowRight, Award } from "lucide-react";
+import { motion } from "motion/react";
 import { useState } from "react";
 import CertificateDetails from "./CertificateDetails";
 
 const Certificate = ({
+  index = 0,
   title,
   issuer,
   date,
@@ -15,7 +17,11 @@ const Certificate = ({
 
   return (
     <>
-      <div
+      <motion.div
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.15 }}
+        transition={{ duration: 0.4, ease: "easeOut", delay: index * 0.08 }}
         onClick={() => setIsOpen(true)}
         className="from-midnight to-navy group flex cursor-pointer flex-col justify-between border border-white/20 bg-gradient-to-l shadow-[4px_4px_0px_#5c33cc] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#7a57db] active:translate-x-1 active:translate-y-1 active:shadow-none"
       >
@@ -59,7 +65,7 @@ const Certificate = ({
             </span>
           </div>
         </div>
-      </div>
+      </motion.div>
 
       {isOpen && (
         <CertificateDetails

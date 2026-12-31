@@ -26,27 +26,29 @@ function App() {
             "Responsive Web",
           ]}
         />
-        <About />
-        <Projects />
-        <div className="mt-20 md:mt-28">
-          <PixelMarquee
-            variant="sand"
-            reverse
-            items={[
-              "HTML5",
-              "CSS3",
-              "Vite",
-              "Motion",
-              "Clean Code",
-              "Web Performance",
-              "Continuous Learning",
-            ]}
-          />
+        <div className="bg-pixel-grid">
+          <About />
+          <Projects />
+          <div className="mt-20 md:mt-28">
+            <PixelMarquee
+              variant="sand"
+              reverse
+              items={[
+                "HTML5",
+                "CSS3",
+                "Vite",
+                "Motion",
+                "Clean Code",
+                "Web Performance",
+                "Continuous Learning",
+              ]}
+            />
+          </div>
+          <Certificates />
+          {/* <Experiences /> */}
+          <Contact />
+          {/* <section className="min-h-screen"></section> */}
         </div>
-        <Certificates />
-        {/* <Experiences /> */}
-        <Contact />
-        {/* <section className="min-h-screen"></section> */}
       </div>
       <VcrHud />
     </div>

@@ -8,6 +8,7 @@ import {
   Mail,
   SquareArrowOutUpRight,
 } from "lucide-react";
+import { motion } from "motion/react";
 import { useState } from "react";
 
 const Contact = () => {
@@ -53,7 +54,13 @@ const Contact = () => {
   return (
     <section className="c-space relative mt-20 pb-20 md:mt-30" id="contact">
       {/* Retro Window / Quest Box */}
-      <div className="from-midnight to-navy mx-auto max-w-4xl border border-white/20 bg-gradient-to-l shadow-[6px_6px_0px_#5c33cc]">
+      <motion.div
+        initial={{ opacity: 0, y: 28 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.15 }}
+        transition={{ duration: 0.45, ease: "easeOut" }}
+        className="from-midnight to-navy mx-auto max-w-4xl border border-white/20 bg-gradient-to-l shadow-[6px_6px_0px_#5c33cc]"
+      >
         {/* Window Top Bar */}
         <div className="bg-primary/60 flex items-center justify-between border-b border-white/10 px-4 py-2.5">
           <div className="flex items-center gap-2">
@@ -73,9 +80,14 @@ const Contact = () => {
         {/* Window Body */}
         <div className="p-6 sm:p-10">
           <div className="flex flex-col gap-2 text-center sm:text-left">
-            <p className="text-sand text-xs tracking-widest uppercase">
-              Open for Collaborations & Projects
-            </p>
+            <div className="flex flex-wrap items-center justify-center gap-3 sm:justify-start">
+              <p className="text-sand text-xs tracking-[0.2em] uppercase">
+                04 / CONTACT
+              </p>
+              <span className="bg-mint text-primary -rotate-2 border border-white/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase shadow-[2px_2px_0px_#030412]">
+                OPEN FOR WORK
+              </span>
+            </div>
             <h2 className="text-heading">Let&apos;s Work Together</h2>
             <p className="subtext max-w-xl">
               Feel free to reach out for collaborations, freelance projects, or
@@ -137,7 +149,7 @@ const Contact = () => {
             })}
           </div>
         </div>
-      </div>
+      </motion.div>
 
       {/* Compact Footer */}
       <div className="mt-16 h-[1px] w-full bg-gradient-to-r from-transparent via-neutral-700 to-transparent" />
