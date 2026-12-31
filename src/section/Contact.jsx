@@ -36,21 +36,21 @@ const Contact = () => {
       title: "GitHub",
       handle: "@Azril-Rojaan-Fauzi",
       icon: Github,
-      hoverShadow: "hover:shadow-[6px_6px_0px_#7a57db]",
+      hoverShadow: "hover:shadow-[4px_4px_0px_#7a57db]",
     },
     {
       href: "https://www.linkedin.com/in/azril-rojaan-fauzi-199a632a9/",
       title: "LinkedIn",
       handle: "Azril Rojaan Fauzi",
       icon: Linkedin,
-      hoverShadow: "hover:shadow-[6px_6px_0px_#33c2cc]",
+      hoverShadow: "hover:shadow-[4px_4px_0px_#33c2cc]",
     },
     {
       href: "https://www.instagram.com/azrilrojan/",
       title: "Instagram",
       handle: "@azrilrojan",
       icon: Instagram,
-      hoverShadow: "hover:shadow-[6px_6px_0px_#ea4884]",
+      hoverShadow: "hover:shadow-[4px_4px_0px_#ea4884]",
     },
   ];
 
@@ -62,7 +62,7 @@ const Contact = () => {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.15 }}
         transition={{ duration: 0.45, ease: "easeOut" }}
-        className="from-midnight to-navy mx-auto max-w-4xl border border-white/20 bg-gradient-to-l shadow-[6px_6px_0px_#5c33cc]"
+        className="from-midnight to-navy mx-auto max-w-4xl border border-white/20 bg-gradient-to-l shadow-[6px_6px_0px_#1f1e39]"
       >
         {/* Window Top Bar */}
         <div className="bg-primary/60 flex items-center justify-between border-b border-white/10 px-4 py-2.5">
@@ -104,7 +104,7 @@ const Contact = () => {
             <button
               type="button"
               onClick={copyEmail}
-              className="bg-primary/50 hover:bg-storm/60 group flex cursor-pointer items-center justify-between border border-white/15 p-4 text-left shadow-[4px_4px_0px_#030412] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[6px_6px_0px_#d6995c] active:translate-x-1 active:translate-y-1 active:shadow-none"
+              className="bg-primary/50 hover:bg-storm/60 group flex cursor-pointer items-center justify-between border border-white/15 p-4 text-left transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[4px_4px_0px_#d6995c] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
             >
               <div className="flex items-center gap-3.5">
                 <div className="bg-midnight flex size-10 items-center justify-center border border-white/10">
@@ -133,7 +133,7 @@ const Contact = () => {
                   href={contact.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`bg-primary/50 hover:bg-storm/60 group flex items-center justify-between border border-white/15 p-4 shadow-[4px_4px_0px_#030412] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 active:translate-x-1 active:translate-y-1 active:shadow-none ${contact.hoverShadow}`}
+                  className={`bg-primary/50 hover:bg-storm/60 group flex items-center justify-between border border-white/15 p-4 transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none ${contact.hoverShadow}`}
                 >
                   <div className="flex items-center gap-3.5">
                     <div className="bg-midnight flex size-10 items-center justify-center border border-white/10">

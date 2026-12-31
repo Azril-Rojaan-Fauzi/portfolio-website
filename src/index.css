@@ -106,23 +106,23 @@ body {
 
 /* about section */
 .grid-1 {
-  @apply relative row-span-2 h-[15rem] overflow-hidden border border-white/15 shadow-[4px_4px_0px_#33c2cc] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#57db96] md:col-span-3 md:h-full;
+  @apply relative row-span-2 h-[15rem] overflow-hidden border border-white/15 transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[4px_4px_0px_#33c2cc] md:col-span-3 md:h-full;
 }
 
 .grid-2 {
-  @apply relative row-span-1 h-[15rem] overflow-hidden border border-white/15 shadow-[4px_4px_0px_#d6995c] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#ea4884] md:col-span-3 md:h-full;
+  @apply relative row-span-1 h-[15rem] overflow-hidden border border-white/15 transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[4px_4px_0px_#d6995c] md:col-span-3 md:h-full;
 }
 
 .grid-3 {
-  @apply relative row-span-1 h-[15rem] overflow-hidden border border-white/15 shadow-[4px_4px_0px_#57db96] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#33c2cc] md:col-span-3 md:h-full;
+  @apply relative row-span-1 h-[15rem] overflow-hidden border border-white/15 transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[4px_4px_0px_#57db96] md:col-span-3 md:h-full;
 }
 
 .grid-4 {
-  @apply relative row-span-1 h-[15rem] overflow-hidden border border-white/15 shadow-[4px_4px_0px_#030412] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#d6995c] md:col-span-2 md:h-full;
+  @apply relative row-span-1 h-[15rem] overflow-hidden border border-white/15 transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[4px_4px_0px_#ea4884] md:col-span-2 md:h-full;
 }
 
 .grid-5 {
-  @apply relative row-span-1 h-[15rem] overflow-hidden border border-white/15 shadow-[4px_4px_0px_#5c33cc] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#7a57db] md:col-span-4 md:h-full;
+  @apply relative row-span-1 h-[15rem] overflow-hidden border border-white/15 transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[4px_4px_0px_#5c33cc] md:col-span-4 md:h-full;
 }
 
 .grid-default-color {

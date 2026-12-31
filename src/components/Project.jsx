@@ -25,7 +25,7 @@ const Project = ({
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.15 }}
         transition={{ duration: 0.45, ease: "easeOut", delay: index * 0.08 }}
-        className="from-midnight to-navy grid grid-cols-1 border border-white/20 bg-gradient-to-l shadow-[6px_6px_0px_#33c2cc] lg:grid-cols-12"
+        className="from-midnight to-navy grid grid-cols-1 border border-white/15 bg-gradient-to-l lg:grid-cols-12"
       >
         {/* Left Column: Project Info */}
         <div className="flex flex-col justify-between p-6 sm:p-8 lg:col-span-5">

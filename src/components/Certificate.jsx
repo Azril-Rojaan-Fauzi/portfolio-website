@@ -3,11 +3,11 @@ import { motion } from "motion/react";
 import { useState } from "react";
 import CertificateDetails from "./CertificateDetails";
 
-const SHADOW_VARIANTS = [
-  "shadow-[4px_4px_0px_#33c2cc] hover:shadow-[6px_6px_0px_#57db96]",
-  "shadow-[4px_4px_0px_#d6995c] hover:shadow-[6px_6px_0px_#ea4884]",
-  "shadow-[4px_4px_0px_#5c33cc] hover:shadow-[6px_6px_0px_#7a57db]",
-  "shadow-[4px_4px_0px_#57db96] hover:shadow-[6px_6px_0px_#33c2cc]",
+const HOVER_SHADOW_VARIANTS = [
+  "hover:shadow-[4px_4px_0px_#33c2cc]",
+  "hover:shadow-[4px_4px_0px_#d6995c]",
+  "hover:shadow-[4px_4px_0px_#5c33cc]",
+  "hover:shadow-[4px_4px_0px_#57db96]",
 ];
 
 const Certificate = ({
@@ -21,7 +21,8 @@ const Certificate = ({
   tags,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
-  const shadowClass = SHADOW_VARIANTS[index % SHADOW_VARIANTS.length];
+  const hoverShadowClass =
+    HOVER_SHADOW_VARIANTS[index % HOVER_SHADOW_VARIANTS.length];
 
   return (
     <>
@@ -31,7 +32,7 @@ const Certificate = ({
         viewport={{ once: true, amount: 0.15 }}
         transition={{ duration: 0.4, ease: "easeOut", delay: index * 0.08 }}
         onClick={() => setIsOpen(true)}
-        className={`from-midnight to-navy group flex cursor-pointer flex-col justify-between border border-white/20 bg-gradient-to-l transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-none ${shadowClass}`}
+        className={`from-midnight to-navy group flex cursor-pointer flex-col justify-between border border-white/15 bg-gradient-to-l transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none ${hoverShadowClass}`}
       >
         <div className="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10">
           {image ? (
