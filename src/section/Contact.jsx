@@ -51,9 +51,9 @@ const Contact = () => {
   ];
 
   return (
-    <section className="c-space relative mt-20 pb-10 md:mt-30" id="contact">
+    <section className="c-space relative mt-20 pb-20 md:mt-30" id="contact">
       {/* Retro Window / Quest Box */}
-      <div className="from-midnight to-navy mx-auto max-w-4xl border border-white/10 bg-gradient-to-l">
+      <div className="from-midnight to-navy mx-auto max-w-4xl border border-white/20 bg-gradient-to-l shadow-[6px_6px_0px_#5c33cc]">
         {/* Window Top Bar */}
         <div className="bg-primary/60 flex items-center justify-between border-b border-white/10 px-4 py-2.5">
           <div className="flex items-center gap-2">
@@ -89,7 +89,7 @@ const Contact = () => {
             <button
               type="button"
               onClick={copyEmail}
-              className="bg-primary/50 hover:bg-storm/60 group flex cursor-pointer items-center justify-between border border-white/10 p-4 text-left duration-200 hover:-translate-y-1 hover:border-white/25"
+              className="bg-primary/50 hover:bg-storm/60 group flex cursor-pointer items-center justify-between border border-white/15 p-4 text-left shadow-[4px_4px_0px_#030412] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[6px_6px_0px_#5c33cc] active:translate-x-1 active:translate-y-1 active:shadow-none"
             >
               <div className="flex items-center gap-3.5">
                 <div className="bg-midnight flex size-10 items-center justify-center border border-white/10">
@@ -118,7 +118,7 @@ const Contact = () => {
                   href={contact.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-primary/50 hover:bg-storm/60 group flex items-center justify-between border border-white/10 p-4 duration-200 hover:-translate-y-1 hover:border-white/25"
+                  className="bg-primary/50 hover:bg-storm/60 group flex items-center justify-between border border-white/15 p-4 shadow-[4px_4px_0px_#030412] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:border-white/30 hover:shadow-[6px_6px_0px_#5c33cc] active:translate-x-1 active:translate-y-1 active:shadow-none"
                 >
                   <div className="flex items-center gap-3.5">
                     <div className="bg-midnight flex size-10 items-center justify-center border border-white/10">
@@ -146,7 +146,7 @@ const Contact = () => {
         <button
           type="button"
           onClick={scrollToTop}
-          className="hover-animation flex cursor-pointer items-center gap-1.5 text-neutral-300 hover:text-white"
+          className="bg-midnight flex cursor-pointer items-center gap-1.5 border border-white/15 px-3 py-1.5 text-neutral-300 shadow-[3px_3px_0px_#5c33cc] transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:text-white active:translate-x-[2px] active:translate-y-[2px] active:shadow-none"
         >
           Back to Top
           <ArrowUp className="size-4" />

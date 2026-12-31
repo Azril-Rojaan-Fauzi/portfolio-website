@@ -5,6 +5,8 @@ import Projects from "./section/Projects";
 import Certificates from "./section/Certificates";
 import Experiences from "./section/Experiences";
 import Contact from "./section/Contact";
+import PixelMarquee from "./components/PixelMarquee";
+import VcrHud from "./components/VcrHud";
 
 function App() {
   return (
@@ -12,13 +14,41 @@ function App() {
       <Navigation />
       <div className="container mx-auto max-w-7xl">
         <Hero />
+        <PixelMarquee
+          variant="royal"
+          items={[
+            "React",
+            "Tailwind CSS",
+            "JavaScript",
+            "UI/UX Design",
+            "Front-End Dev",
+            "Firebase",
+            "Responsive Web",
+          ]}
+        />
         <About />
         <Projects />
+        <div className="mt-20 md:mt-28">
+          <PixelMarquee
+            variant="sand"
+            reverse
+            items={[
+              "HTML5",
+              "CSS3",
+              "Vite",
+              "Motion",
+              "Clean Code",
+              "Web Performance",
+              "Continuous Learning",
+            ]}
+          />
+        </div>
         <Certificates />
         {/* <Experiences /> */}
         <Contact />
         {/* <section className="min-h-screen"></section> */}
       </div>
+      <VcrHud />
     </div>
   );
 }

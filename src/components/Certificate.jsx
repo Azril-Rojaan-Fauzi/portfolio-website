@@ -17,7 +17,7 @@ const Certificate = ({
     <>
       <div
         onClick={() => setIsOpen(true)}
-        className="from-midnight to-navy group flex cursor-pointer flex-col justify-between border border-white/10 bg-gradient-to-l duration-200 hover:-translate-y-1"
+        className="from-midnight to-navy group flex cursor-pointer flex-col justify-between border border-white/20 bg-gradient-to-l shadow-[4px_4px_0px_#5c33cc] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#7a57db] active:translate-x-1 active:translate-y-1 active:shadow-none"
       >
         <div className="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10">
           {image ? (

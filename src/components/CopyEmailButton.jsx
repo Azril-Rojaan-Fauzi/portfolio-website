@@ -18,7 +18,7 @@ const CopyEmailButton = () => {
       onClick={copyToClipBoard}
       whileHover={{ y: -5 }}
       whileTap={{ scale: 1.05 }}
-      className="bg-primary relative w-[12rem] cursor-pointer overflow-hidden px-1 py-4 text-center text-sm font-extralight"
+      className="bg-primary relative w-[12rem] cursor-pointer overflow-hidden border border-white/20 px-1 py-4 text-center text-sm font-extralight shadow-[4px_4px_0px_#030412] transition-shadow hover:shadow-[6px_6px_0px_#030412] active:translate-x-1 active:translate-y-1 active:shadow-none"
     >
       <AnimatePresence mode="wait">
         {copied ? (

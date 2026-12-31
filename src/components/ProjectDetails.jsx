@@ -13,13 +13,13 @@ const ProjectDetails = ({
   return (
     <div className="fixed inset-0 z-50 flex h-full w-full items-center justify-center overflow-hidden backdrop-blur-sm">
       <motion.div
-        className="from-midnight to-navy relative max-w-2xl border border-white/10 bg-gradient-to-l shadow-sm"
+        className="from-midnight to-navy relative max-w-2xl border border-white/20 bg-gradient-to-l shadow-[8px_8px_0px_#5c33cc]"
         initial={{ opacity: 0, scale: 0.5 }}
         animate={{ opacity: 1, scale: 1 }}
       >
         <button
           onClick={closeModal}
-          className="bg-midnight absolute top-5 right-5 cursor-pointer p-2 hover:bg-gray-500"
+          className="bg-midnight absolute top-5 right-5 cursor-pointer border border-white/20 p-2 shadow-[3px_3px_0px_#030412] transition-all hover:bg-gray-700 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none"
         >
           <X className="h-6 w-6" />
         </button>

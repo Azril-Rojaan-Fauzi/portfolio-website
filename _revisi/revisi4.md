@@ -1,0 +1,3 @@
+4. Beri Chapter Number, Tilted Sticker, dan Tekstur Grid Halus
+Chapter & Sticker: Tambahkan label kecil di atas setiap judul (mis. 01 / ABOUT, 02 / PROJECTS) dan sesekali beri aksen badge miring (-rotate-2 atau rotate-1) pada kata kunci atau status (mis. AVAILABLE / COMING SOON) agar layout tidak terasa terlalu kaku lurus semua.
+Tekstur Background: Setelah Hero (ParallaxBackground), background ke bawahnya polos #030412 semua. Menambahkan pola subtle grid / dot-matrix tipis (opacity 3–5%) di belakang section atau di dalam card akan memberi tekstur visual tanpa mengganggu teks.
